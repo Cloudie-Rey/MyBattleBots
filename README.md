@@ -19,7 +19,7 @@ An ongoing archive documenting my combat robotics builds across competition seas
 - **Horizontal Spinner Weapon System:** Balanced rotary weapon assembly designed for kinetic energy transfer and stable rotational spin-up during arena engagements.
 - **Electrical & Drivetrain Wiring:** Completed full internal wiring, motor/ESC integration, power distribution, and receiver layout within a compact footprint.
 
-<img src="2026pics/back.jpeg" alt="2026 Beyblade Combat Robot Rear Assembly" width="500"/>
+<img src="2026pics/front.jpeg" alt="2026 Beyblade Combat Robot Rear Assembly" width="500"/>
 
 ---
 
